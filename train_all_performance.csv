@@ -1,0 +1,21 @@
+Horizon_h,Model,MAE_km,RMSE_km,Skill
+6,persistence,52.47,62.31,0.0
+6,Random Forest,26.04,40.74,0.3462
+6,XGBoost,21.88,67.02,-0.0756
+6,Ridge,14.03,17.29,0.7225
+12,persistence,104.09,123.43,0.0
+12,Random Forest,39.47,58.11,0.5292
+12,XGBoost,30.49,55.63,0.5493
+12,Ridge,30.54,38.04,0.6918
+24,persistence,205.87,243.48,0.0
+24,Random Forest,79.01,99.34,0.592
+24,XGBoost,60.65,88.59,0.6361
+24,Ridge,70.56,87.2,0.6418
+48,persistence,403.4,475.12,0.0
+48,Random Forest,174.96,213.81,0.55
+48,XGBoost,147.37,188.06,0.6042
+48,Ridge,168.38,205.3,0.5679
+72,persistence,594.15,697.15,0.0
+72,Random Forest,282.18,343.36,0.5075
+72,XGBoost,250.9,311.76,0.5528
+72,Ridge,283.03,341.62,0.51

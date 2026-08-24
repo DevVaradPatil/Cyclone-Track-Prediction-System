@@ -1,0 +1,59 @@
+# -----------------------------
+# Python / notebook artifacts
+# -----------------------------
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+
+# -----------------------------
+# Data files (raw and engineered)
+# Keep datasets out of git due to size and reproducibility concerns.
+# -----------------------------
+datasets/
+
+# -----------------------------
+# Legacy pipeline (old/buggy backup)
+# -----------------------------
+old_backup_files/
+outputs/
+
+# -----------------------------
+# Generated model/output artifacts
+# Keep only small, useful metrics CSVs.
+# -----------------------------
+output/**
+!output/
+!output/train_all_new/
+!output/train_all_new/per_basin_rmse.csv
+
+# Explicit large/generated artifact types
+*.pt
+*.pth
+*.png
+*.jpg
+*.jpeg
+*.html
+
+# -----------------------------
+# Paper / submission artifacts
+# -----------------------------
+paper*.pdf
+paper*.tex
+paper*.aux
+paper*.log
+paper*.out
+paper*.toc
+paper*.synctex.gz
+
+EE708_*.pdf
+EE708_*.pptx
+*.zip
+
+# -----------------------------
+# Optional local editor/system files
+# -----------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
